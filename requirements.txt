@@ -1,7 +1,7 @@
-transformers~=4.43.3
+transformers~=4.49.0
 accelerate~=1.6.0
 wandb
 wonderwords
-peft
+peft==0.10.0
 datasets
 einops
