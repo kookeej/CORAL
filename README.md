@@ -48,7 +48,7 @@ bash run_redial.sh
 ```
 
 ## 🧾 Citation
-If you find this work helpful, please cite our paper:
+If you find this work helpful, please cite our paper.
 ```
 @inproceedings{kook-etal-2025-empowering,
     title = "Empowering Retrieval-based Conversational Recommendation with Contrasting User Preferences",
